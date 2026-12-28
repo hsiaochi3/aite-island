@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 課程群島</title>
+<meta name="claude:search" content="一個 3D 互動群島網站，協助大學與國小老師設計 AI 融入課程。五座六邊形小島分別是課例、課程設計、AI 鷹架、數位教材與教學實踐，前方的社群島有自然、國語、數學、教育哲學、教育政策五個教師社群，中央燈塔是造課工坊，可以產生課程設計文字。低多邊形海島風格，有日夜切換、走路的小人與導覽。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="sea" aria-label="3D 群島，可拖曳旋轉、滾輪縮放、點選小島"></canvas>
+<div id="labels"></div>
+<div id="bubble" role="status"></div>
+<header class="card" id="brand"><h1 id="title">AI 課程群島</h1><p id="sub"></p></header>
+<nav class="card bar" id="top" aria-label="主選單">
+<button id="bHome"><i data-i="map"></i>全景</button><button id="bComm"><i data-i="people"></i>社群</button><button id="bList"><i data-i="list"></i>清單</button><button id="bMake" class="hot"><i data-i="pen"></i>造課</button><button id="bHelp"><i data-i="help"></i>說明</button></nav>
+<div id="modes" role="group" aria-label="情境"></div>
+<p id="say"></p>
+<nav class="card bar" id="tour" aria-label="導覽">
+<button id="bPrev"><i data-i="left"></i>上一站</button><button id="bTour"><i data-i="walk"></i><span>導覽</span></button><button id="bNext"><i data-i="right"></i>下一站</button><button id="bNight"><i data-i="moon"></i><span>夜晚</span></button></nav>
+<aside id="panel" class="card" aria-live="polite" hidden><button class="x" id="pClose" aria-label="關閉說明">×</button><div id="pBody"></div></aside>
+<div id="intro"><div><h2 id="iTitle">AI 課程群島</h2><p>正在升起小島…</p><button id="bSkip">略過開場</button></div></div>
+<dialog id="dlg"><button class="x" id="dClose" aria-label="關閉">×</button><div id="dBody"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="lib/three.min.js"></script>
+<script src="world.js"></script>
+<script src="app.js"></script>
+</body></html>
